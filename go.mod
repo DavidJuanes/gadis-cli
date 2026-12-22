@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/chromedp/cdproto v0.161.7
+	github.com/chromedp/cdproto v0.162.3
 	github.com/chromedp/chromedp v0.24.8
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/net v0.65.0
